@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "The Legend of Zelda: Ocarina of Time", "genre": "Ação-Aventura", "metascore": 99, "year": 1998 },
+  { "id": 2, "name": "Tony Hawk's Pro Skater 2", "genre": "Desporto", "metascore": 98, "year": 2000 },
+  { "id": 3, "name": "Grand Theft Auto IV", "genre": "Ação-Aventura", "metascore": 98, "year": 2008 },
+  { "id": 4, "name": "SoulCalibur", "genre": "Luta", "metascore": 98, "year": 1999 },
+  { "id": 5, "name": "Super Mario Galaxy", "genre": "Plataformas", "metascore": 97, "year": 2007 },
+  { "id": 6, "name": "Super Mario Galaxy 2", "genre": "Plataformas", "metascore": 97, "year": 2010 },
+  { "id": 7, "name": "The Legend of Zelda: Breath of the Wild", "genre": "Ação-Aventura", "metascore": 97, "year": 2017 },
+  { "id": 8, "name": "Red Dead Redemption 2", "genre": "Ação-Aventura", "metascore": 97, "year": 2018 },
+  { "id": 9, "name": "Grand Theft Auto V", "genre": "Ação-Aventura", "metascore": 97, "year": 2013 },
+  { "id": 10, "name": "Perfect Dark", "genre": "Tiro (FPS)", "metascore": 97, "year": 2000 },
+  { "id": 11, "name": "Metroid Prime", "genre": "Ação-Aventura", "metascore": 97, "year": 2002 },
+  { "id": 12, "name": "Grand Theft Auto III", "genre": "Ação-Aventura", "metascore": 97, "year": 2001 },
+  { "id": 13, "name": "Super Mario Odyssey", "genre": "Plataformas", "metascore": 97, "year": 2017 },
+  { "id": 14, "name": "Halo: Combat Evolved", "genre": "Tiro (FPS)", "metascore": 97, "year": 2001 },
+  { "id": 15, "name": "Tony Hawk's Pro Skater 3", "genre": "Desporto", "metascore": 97, "year": 2001 }
+]
